@@ -12,8 +12,9 @@ language server, [`@birchseek/language-server`](https://www.npmjs.com/package/@b
 
 ## Install
 
-Open the extensions page in Zed and search for "BirchSeek SEO Check". For MDX, install the MDX
-extension too.
+The extension is not in Zed's extension list yet. Clone this repository, run "zed: install dev
+extension" in Zed and choose the folder. Zed compiles it with Rust from [rustup](https://rustup.rs).
+For MDX, install the MDX extension too.
 
 The extension installs the language server from npm. When `birchseek-language-server` is in your
 `PATH`, it uses that one.
@@ -44,9 +45,6 @@ In the `settings.json` of Zed or of a project:
 [All settings](https://github.com/birchseek/integrations/tree/main/language-server#settings)
 
 ## Development
-
-Run "zed: install dev extension" in Zed and choose this folder. Zed compiles it with Rust from
-[rustup](https://rustup.rs).
 
 ```sh
 cargo clippy --target wasm32-wasip2 -- -D warnings
