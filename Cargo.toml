@@ -1,0 +1,13 @@
+[package]
+name = "birchseek-seo-lsp"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+repository = "https://github.com/birchseek/zed-seo-check"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"
